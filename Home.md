@@ -14,7 +14,7 @@ https://qiita.com/kolife/items/a0af7702eef05994fbfb<br>
 ### Web Speech API
 https://developer.mozilla.org/ja/docs/Web/API/Web_Speech_API<br>
 
-### Chromeでサーバーを起動するプラグイン
+### Chromeでサーバーを起動するプラグイン<br>
 https://chrome.google.com/webstore/detail/web-server-for-chrome/ofhbbkphhbklhfoeikjpcbhemlocgigb/related?hl=ja&<br>
 
 ### 起動後は下記にアクセスする
