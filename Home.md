@@ -21,7 +21,7 @@ https://chrome.google.com/webstore/detail/web-server-for-chrome/ofhbbkphhbklhfoe
 http://127.0.0.1:8887/<br>
 
 ### firebaseにデプロイ済み
-URL
-https://auto-writing-4a088.web.app/
-下記QRコードよりアクセスできます。
+URL<br>
+https://auto-writing-4a088.web.app/<br>
+下記QRコードよりアクセスできます。<br>
 ![qrcode](https://user-images.githubusercontent.com/187446/134681678-465c8a12-1498-43e4-a46c-50ef23a41990.png)
